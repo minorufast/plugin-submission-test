@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: plugin-submission
+  description: Plugin de teste publicado via Nest
+  tags:
+    - plugin
+spec:
+  type: service
+  owner: team-platform
+  lifecycle: experimental
