@@ -3,6 +3,8 @@ kind: Component
 metadata:
   name: plugin-submission
   description: Plugin de teste
+  annotations:
+    github.com/project-slug: minorufast/plugin-submission-test
 spec:
   type: service
   lifecycle: experimental
